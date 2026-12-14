@@ -3,7 +3,7 @@
 | &#10060; | **web_action_conditionable** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_action_conditionable)</sup> | web_action_conditionable | frameworks module |
 | &#10134; | **web_calendar_slot_duration** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_calendar_slot_duration)</sup> | Customizable calendar slot durations | don't need this feature yet |
 | &#10134; | **web_chatter_position** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_chatter_position)</sup> | Add an option to change the chatter position | don't need this feature yet |
-| &#10134; | **web_company_color** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_company_color)</sup> | Web Company Color | don't need this feature yet |
+| &#09989; | **web_company_color** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_company_color)</sup> | Web Company Color | feat-web-view |
 | &#10134; | **web_copy_confirm** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_copy_confirm)</sup> | Show confirmation dialogue before copying records | don't need this feature yet |
 | &#09989; | **web_dark_mode** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_dark_mode)</sup> | Enabled Dark Mode for the Odoo Backend | feat-web-view |
 | &#10134; | **web_datetime_picker_default_time** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_datetime_picker_default_time)</sup> | Allows to define a default time on datetime picker | don't need this feature yet |
@@ -34,7 +34,7 @@
 | &#10134; | **web_refresher** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_refresher)</sup> | Web Refresher | don't need this feature yet |
 | &#10134; | **web_remember_tree_column_width** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_remember_tree_column_width)</sup> | Remember the tree columns' widths across sessions. | don't need this feature yet |
 | &#09989; | **web_responsive** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_responsive)</sup> | Responsive web client, community-supported | feat-web-view |
-| &#10134; | **web_responsive_company_color** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_responsive_company_color)</sup> | Styling hooks for web_responsive elements | don't need this feature yet |
+| &#09989; | **web_responsive_company_color** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_responsive_company_color)</sup> | Styling hooks for web_responsive elements | feat-web-view |
 | &#10134; | **web_save_discard_button** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_save_discard_button)</sup> | Save & Discard Buttons | don't need this feature yet |
 | &#10134; | **web_search_with_and** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_search_with_and)</sup> | Use AND conditions on omnibar search | don't need this feature yet |
 | &#10060; | **web_send_message_popup** <sup>[\[&#x2197;\]](https://github.com/OCA/web/tree/18.0/web_send_message_popup)</sup> | Web Send Message as Popup | frameworks module |
