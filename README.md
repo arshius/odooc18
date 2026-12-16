@@ -152,7 +152,7 @@ U
 V
 
 W
-- **Web** <sup>[[&#x2197;]](https://github.com/OCA/web) [\[65&#9898;\(4&#9989;\|28&#10134;\|33&#10060;\)\]](todo/web.md)</sup>
+- **Web** <sup>[[&#x2197;]](https://github.com/OCA/web) [\[65&#9898;\(13&#9989;\|12&#10134;\|40&#10060;\)\]](todo/web.md)</sup>
 - **Web Api** <sup>[[&#x2197;]](https://github.com/OCA/web-api)</sup>
 - **Website** <sup>[[&#x2197;]](https://github.com/OCA/website)</sup>
 - **Wms** <sup>[[&#x2197;]](https://github.com/OCA/wms)</sup>
