@@ -96,7 +96,7 @@ P
 - **Pos** <sup>[[&#x2197;]](https://github.com/OCA/pos)</sup>
 - **Product Attribute** <sup>[[&#x2197;]](https://github.com/OCA/product-attribute)</sup>
 - **Product Pack** <sup>[[&#x2197;]](https://github.com/OCA/product-pack)</sup>
-- **Product Variant** <sup>[[&#x2197;]](https://github.com/OCA/product-variant) [\[12&#9898;\(2&#9989;\|10&#10134;\|0&#10060;\)\]](todo/product-variant.md)</sup>
+- **Product Variant** <sup>[[&#x2197;]](https://github.com/OCA/product-variant) [\[12&#9898;\(3&#9989;\|5&#10134;\|4&#10060;\)\]](todo/product-variant.md)</sup>
 - **Project** <sup>[[&#x2197;]](https://github.com/OCA/project)</sup>
 - **Purchase Reporting** <sup>[[&#x2197;]](https://github.com/OCA/purchase-reporting)</sup>
 - **Purchase Workflow** <sup>[[&#x2197;]](https://github.com/OCA/purchase-workflow)</sup>
