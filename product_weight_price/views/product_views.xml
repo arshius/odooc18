@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_weight_price" model="ir.ui.view">
+        <field name="name">product.template.weight.price.form</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='list_price_uom']" position="after">
+                <label for="price_per_kg"/>
+                <div name="price_per_kg_uom">
+                    <field name="price_per_kg" class="oe_inline" widget="monetary" options="{'currency_field': 'currency_id', 'field_digits': True}"/>
+                    <span> per kg</span>
+                </div>
+            </xpath>
+            <xpath expr="//label[@for='weight']" position="attributes">
+                <attribute name="invisible">type != 'consu'</attribute>
+            </xpath>
+            <xpath expr="//div[@name='weight']" position="attributes">
+                <attribute name="invisible">type != 'consu'</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>
+
