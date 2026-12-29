@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_attribute_value_view_form_auto_tmpl" model="ir.ui.view">
+        <field name="name">product.template.attribute.value.form.auto.tmpl</field>
+        <field name="model">product.template.attribute.value</field>
+        <field name="inherit_id" ref="product.product_template_attribute_value_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='exclude_for']" position="attributes">
+                <attribute name="context">{'default_product_tmpl_id': product_tmpl_id}</attribute>
+            </xpath>
+            <xpath expr="//field[@name='exclude_for']//field[@name='product_tmpl_id']" position="attributes">
+                <attribute name="readonly">1</attribute>
+                <attribute name="force_save">1</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_attribute_view_form_global_exclusions" model="ir.ui.view">
+        <field name="name">product.attribute.form.global.exclusions</field>
+        <field name="model">product.attribute</field>
+        <field name="inherit_id" ref="product.product_attribute_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='value_ids']//field[@name='name']" position="after">
+                <field name="exclude_attribute_value_ids" widget="many2many_tags" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

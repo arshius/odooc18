@@ -1,0 +1,9 @@
+.o_sale_product_configurator_dialog {
+  li:has(> .o_sale_product_configurator_ptav_color.css_not_available) {
+    display: none !important;
+  }
+
+  select option[disabled] {
+    display: none;
+  }
+}
